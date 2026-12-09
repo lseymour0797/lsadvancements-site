@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17181a">
+    <meta name="description" content="Set up repeating shifts and alarms once, or build your schedule day by day. Shift Change&trade; is a calendar and alarm app for Android and iPhone.">
+    <title>About | Shift Change&trade;</title>
+    <link rel="icon" href="assets/shift-change-logo.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header shell">
+      <a class="brand" href="index.html" aria-label="Shift Change&trade; home">
+        <img src="assets/shift-change-logo.png" width="231" height="196" alt="">
+        <span class="brand-mark" aria-hidden="true">&trade;</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://play.google.com/store/apps/details?id=com.lsadvancements.shiftchange">Google Play</a>
+        <a href="https://apps.apple.com/app/idXXXXXXXXXX">App Store</a>
+      </nav>
+    </header>
+
+    <main class="shell page" id="main">
+      <section class="hero" aria-labelledby="about-heading">
+        <div class="hero-copy">
+          <p class="eyebrow">For rotating and unpredictable shifts</p>
+          <h1 class="hook" id="about-heading"><span class="hook-opening">Set it and forget it.</span> <span class="accent-text">Yeah, that's possible now.<sup class="footnote-marker"><a href="#alarm-limitations" aria-label="Read the alarm limitations">*</a></sup></span></h1>
+          <p class="lede">Set up your rotation and shift alarms once. They keep repeating with no set end date unless you choose one, so there's nothing to re-enter each week. If your schedule changes all the time, add shifts and alarms one day at a time as you get them.</p>
+          <div class="hero-actions">
+            <a class="button button-secondary" href="https://play.google.com/store/apps/details?id=com.lsadvancements.shiftchange">Google Play</a>
+            <a class="button button-secondary" href="https://apps.apple.com/app/idXXXXXXXXXX">App Store</a>
+            <a class="button" href="contact.html">Contact us <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <p class="platform">Designed for Android and iPhone</p>
+        </div>
+
+        <fieldset class="app-preview">
+          <legend>Explore Shift Change&trade;</legend>
+          <div class="screenshot-options">
+            <label><input type="radio" name="app-page" value="today" checked> Today</label>
+            <label><input type="radio" name="app-page" value="calendar"> Calendar</label>
+            <label><input type="radio" name="app-page" value="settings"> Settings</label>
+          </div>
+          <figure class="app-screenshot" data-page="today">
+            <img class="panel" src="assets/shift-change-today.png" width="1440" height="3060" alt="Today in Shift Change&trade; on Android, showing the next shift, upcoming alarm, stopwatch, timer, and two-week schedule.">
+            <figcaption>Shift Change&trade; Today on Android</figcaption>
+          </figure>
+          <figure class="app-screenshot" data-page="calendar">
+            <img class="panel" src="assets/shift-change-calendar.png" width="1440" height="3060" alt="December calendar in Shift Change&trade; on Android, with red workdays, alarm times, green payday markers, and shift swaps.">
+            <figcaption>Shift Change&trade; Calendar on Android</figcaption>
+          </figure>
+          <figure class="app-screenshot" data-page="settings">
+            <img class="panel" src="assets/shift-change-settings.png" width="1440" height="3060" alt="Settings in Shift Change&trade; on Android, showing profile, rotation, additional rotations, and payday cycle options.">
+            <figcaption>Shift Change&trade; Settings on Android</figcaption>
+          </figure>
+          <figure class="app-live">
+            <iframe class="panel" id="live-demo" data-src="demo/index.html" title="Interactive Shift Change&trade; demo with sample data"></iframe>
+            <figcaption>Interactive demo with sample data. Tap around; nothing is saved.</figcaption>
+          </figure>
+        </fieldset>
+        <script>
+          // The live demo is the real app's Today, Calendar and Settings built
+          // for the web. Without scripts, the screenshots are shown instead.
+          (function () {
+            var frame = document.getElementById('live-demo');
+            var picker = document.querySelector('.app-preview');
+            document.documentElement.classList.add('has-live-demo');
+            function show(page) {
+              var demo = frame.src && frame.contentWindow;
+              if (demo && typeof demo.shiftChangeDemoShow === 'function') {
+                demo.shiftChangeDemoShow(page);
+              } else {
+                frame.src = frame.dataset.src + '?page=' + page;
+              }
+            }
+            picker.addEventListener('change', function (event) { show(event.target.value); });
+            show(picker.querySelector(':checked').value);
+          })();
+        </script>
+      </section>
+
+      <section class="details" aria-labelledby="features-heading">
+        <h2 id="features-heading">What Shift Change&trade; does</h2>
+        <div class="cards">
+          <article class="panel card">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2"/>
+              </svg>
+            </span>
+            <h3>A rotation that keeps going</h3>
+            <p>Build your shift pattern once and set alarms for the shifts you work. The pattern and its alarms carry forward from one rotation to the next.</p>
+          </article>
+          <article class="panel card">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>
+              </svg>
+            </span>
+            <h3>Build your schedule day by day</h3>
+            <p>No fixed rotation? Add shifts to individual calendar dates and set one-time alarms as needed. You can also add a shift when plans change, without rebuilding your rotation.</p>
+          </article>
+          <article class="panel card">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8m-8 4h6"/>
+              </svg>
+            </span>
+            <h3>Notes, reminders, and paydays</h3>
+            <p>Add notes to calendar dates and set reminders for them. Track paydays on their own schedule, separate from your alarms.</p>
+          </article>
+        </div>
+      </section>
+
+      <aside class="limitations" id="alarm-limitations">
+        <p><a class="footnote-star" href="#about-heading" aria-label="Return to the headline">*</a> A repeating rotation can have no end date, but alarms aren't queued forever. To work within phone limits, Shift Change&trade; schedules alarms in a rolling window—up to about 366 days ahead and 400 alarms at a time. Older iOS versions have a smaller notification limit. The app needs opportunities to refresh the queue, and operating-system or battery restrictions, revoked permissions, force-stopping the app, or removing it or its data can interrupt delivery. That's why alarms can't be guaranteed indefinitely.</p>
+      </aside>
+    </main>
+
+    <footer class="site-footer shell">
+      <strong>Shift Change&trade;</strong>
+      <span>Calendar and alarms for rotating and unpredictable shifts.</span>
+    </footer>
+  </body>
+</html>

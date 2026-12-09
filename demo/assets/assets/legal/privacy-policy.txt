@@ -1,0 +1,37 @@
+PRIVACY POLICY - DRAFT FOR OWNER REVIEW
+
+This draft is not ready for public release. Complete every @@LEGAL_DRAFT_PLACEHOLDER@@, confirm the statements against the exact release build, and obtain qualified legal review before distribution.
+
+Effective date: @@LEGAL_DRAFT_PLACEHOLDER@@
+App operator: @@LEGAL_DRAFT_PLACEHOLDER@@
+Privacy contact email: @@LEGAL_DRAFT_PLACEHOLDER@@
+
+ABOUT THIS APP
+
+Shift Change is a general-audience shift calendar and alarm app. It is not designed specifically for children under 13. The initial intended store distribution is the United States; actual availability depends on the country and region settings selected in each app store.
+
+INFORMATION STORED ON YOUR DEVICE
+
+The app stores information you enter or create, including your name, occupation selections, shift patterns and dates, notes, alarms, app preferences, and the version of the Terms of Use you accepted. This information is stored in the app's private local storage so the calendar, alarms, and settings can work. The app does not provide its own encryption layer for these stored values.
+
+The current app has no account service, app-operated server, analytics SDK, or crash-reporting SDK. We do not receive the schedule, profile, notes, or settings stored by the app. The operating system may process information needed to deliver alarms, notifications, widgets, backups, and app distribution under its own terms and settings.
+
+PERMISSIONS
+
+Alarm and notification permissions are used to schedule and deliver the alarms and reminders you configure. On Android, the app may ask you to allow notifications, exact alarms, Do Not Disturb access, full-screen alerts, display over other apps, and unrestricted background activity or manufacturer-specific auto-start behavior. These settings support alarm delivery and may open operating-system settings; the app does not use them to collect your schedule for an app-operated server. On iOS, notification or AlarmKit authorization is used for configured alarms. Alarm and shift information may appear in notifications, alarms, or the app widget according to your settings and the operating system. The app does not access your device calendar in the current release.
+
+BACKUPS, RETENTION, AND DELETION
+
+Your app data remains on the device until you erase it in Settings or remove the app. The Settings action named "Erase everything and start over" clears the app's saved preferences and silences its scheduled alarms. Device or cloud backups may contain app data and are controlled by your operating-system and account backup settings. Removing app data from a device does not necessarily remove a separate backup; consult the platform provider for backup controls and deletion behavior.
+
+SHARING AND EXTERNAL LINKS
+
+We do not sell or disclose the locally stored schedule, profile, notes, or settings to an app-operated server. This draft must be updated if the app adds any account, analytics, crash reporting, advertising, or server feature. If a future build includes an offer or other external link, opening it takes you to a third-party service that operates under its own privacy practices. The current source has no configured sponsor offers.
+
+YOUR CHOICES AND CONTACT
+
+You can edit or erase app data in the app. For privacy questions, contact @@LEGAL_DRAFT_PLACEHOLDER@@. Complete this contact before release. Because the app does not receive the locally stored information, we generally cannot retrieve or delete a particular device's data for you.
+
+CHANGES
+
+We will update this policy when app behavior or applicable requirements change. The effective date and a public policy URL must be supplied before store submission.

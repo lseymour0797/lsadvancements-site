@@ -1,0 +1,40 @@
+TERMS OF USE - DRAFT FOR OWNER REVIEW
+
+This draft is not ready for public release. Complete every @@LEGAL_DRAFT_PLACEHOLDER@@, confirm the statements against the exact release build, and obtain qualified legal review before distribution.
+
+Effective date: @@LEGAL_DRAFT_PLACEHOLDER@@
+App operator: @@LEGAL_DRAFT_PLACEHOLDER@@
+Support and legal contact: @@LEGAL_DRAFT_PLACEHOLDER@@
+Governing-law and venue clause: @@LEGAL_DRAFT_PLACEHOLDER@@
+
+ACCEPTANCE AND SCOPE
+
+These terms apply to your use of Shift Change. The platform provider's terms also apply to your download and use of the app. If you do not agree, do not use the app. These terms do not take away consumer rights that cannot be waived under applicable law.
+
+PERMISSION TO USE THE APP
+
+The app operator grants you a limited, personal, non-exclusive, non-transferable permission to install and use the app for your own lawful purposes, subject to these terms and the applicable app-store rules. The app and its software, name, icons, and original artwork remain the property of their respective rights holders. No ownership is transferred to you.
+
+YOUR DATA AND DEVICE
+
+You are responsible for the information and schedules you enter, keeping your device and backups secure, and choosing whether to grant operating-system permissions. The app currently stores schedule and profile information locally; see the Privacy Policy for details. Do not enter information you are not authorized to store on your device.
+
+ALARM AND SAFETY LIMITATIONS
+
+Alarms depend on device hardware, operating-system behavior, power, battery and background restrictions, settings, permissions, and user configuration. Delivery may be delayed, muted, interrupted, or unavailable. The app is not an emergency service or a guaranteed life-safety system. Do not rely on it as your only means of waking up or meeting a critical obligation; use an independent backup alarm where needed.
+
+NO WARRANTY; LIABILITY
+
+To the maximum extent permitted by applicable law, the app is provided "as is" and "as available," without warranties that cannot lawfully be excluded. To the maximum extent permitted by law, the app operator is not liable for indirect, incidental, special, consequential, exemplary, or punitive damages arising from use or inability to use the app. Nothing in these terms excludes or limits liability or consumer rights that applicable law does not allow to be excluded or limited. The final warranty, liability, and any monetary cap language requires jurisdiction-specific legal review before release.
+
+THIRD-PARTY SERVICES
+
+The app may rely on operating-system features and, if enabled in a future version, may open external websites. Those services are governed by their own terms and privacy notices. We do not control third-party services.
+
+CHANGES AND TERMINATION
+
+We may update or discontinue the app as permitted by law and applicable store rules. You may stop using it and remove it from your device at any time. These terms do not authorize us to delete data held separately in a platform backup.
+
+GOVERNING LAW AND CONTACT
+
+The governing-law, venue, and dispute provisions have intentionally been left for legal review. Do not publish these terms until the placeholder above is replaced with wording appropriate for the operator's location, distribution territories, and consumer-protection requirements. Contact: @@LEGAL_DRAFT_PLACEHOLDER@@.
