@@ -452,6 +452,7 @@ h1 {
   border: 1px solid var(--line);
   border-radius: 1rem;
   background: #fff;
+  color: #17181a;
 }
 
 @media (max-width: 48rem) {
