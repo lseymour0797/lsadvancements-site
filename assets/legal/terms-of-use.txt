@@ -1,0 +1,223 @@
+SHIFT CHANGE™ TERMS OF USE AND END USER LICENSE AGREEMENT
+L.S. Advancements LLC  |  lsadvancements.com  |  Shift Change™ mobile app (iOS and Android)
+Last Updated: __December 17th, 2026__          Effective Date: __December 17th, 2026__
+These Terms of Use and End User License Agreement (these "Terms") are a binding agreement between you and L.S. Advancements LLC, a Florida limited liability company. They cover your download, installation, and use of the Shift Change mobile app and our website and interactive demo. Please read them carefully.
+PLEASE READ CAREFULLY. SECTION 14 CONTAINS A BINDING ARBITRATION AGREEMENT AND A WAIVER OF CLASS ACTIONS AND JURY TRIALS. UNLESS YOU OPT OUT WITHIN 30 DAYS AS EXPLAINED IN SECTION 14.7, MOST DISPUTES WITH US WILL BE RESOLVED IN INDIVIDUAL ARBITRATION. SHIFT CHANGE IS A CONVENIENCE TOOL, NOT A LIFE-SAFETY DEVICE. ALWAYS KEEP A BACKUP ALARM (SECTION 5).
+Key Terms. In these Terms:
+"Company," "we," "us," and "our" mean L.S. Advancements LLC.
+"App" means the Shift Change mobile application, including its alarms, timers, reminders, widgets, Live Activities, updates, and related features.
+"Website" means lsadvancements.com, and "Demo" means the interactive sample-data demo on the Website.
+"User Data" means the schedules, notes, alarms, profile details, and settings you enter in the App.
+"Sponsor Offer" means a paid sponsor link or offer that may appear in the App's Exclusives tab.
+"App Store" means the Apple App Store or Google Play, and "App Store Provider" means Apple Inc. or Google LLC.
+"you" means the person using the App, Website, or Demo.
+1. ACCEPTANCE OF THESE TERMS
+1.1 Agreement by Use
+By selecting "Agree & continue," installing, or using the App, or by using the Website or Demo, you agree to these Terms and confirm that you have read our Privacy Policy. If you do not agree, do not install or use the App, and remove it from your device.
+1.2 Clickwrap / Explicit Consent
+The App asks you to accept these Terms by selecting "Agree & continue" before you use it. That selection is your electronic signature and has the same effect as a handwritten signature under the federal Electronic Signatures in Global and National Commerce Act and the Florida Uniform Electronic Transaction Act (Section 668.50, Florida Statutes). The App saves a record of the version you accepted on your device. If we make a material change, the App may ask you to accept the updated Terms before you continue using it.
+1.3 These Terms and App Store Terms
+These Terms are between you and the Company only, not Apple Inc., Google LLC, or any other App Store Provider. The App Store Provider's own terms also apply to your download and use of the App. Section 11 contains additional terms that apply depending on where you obtained the App.
+1.4 Updates and Modifications
+We may update these Terms from time to time. We will post the updated Terms in the App and on the Website and change the "Last Updated" date. For material changes, we will give you notice in the App at least 15 days before the change takes effect, unless the change is required sooner by law. Changes apply going forward only and do not apply to a dispute that arose before the change. If you keep using the App after a change takes effect, you accept the updated Terms.
+2. ELIGIBILITY AND MINORS
+2.1 Age Requirement
+You must be at least 13 years old to use the App. The App is intended for a general audience and is not directed to children under 13. If we learn that a child under 13 is using the App, we may require that the App be removed from that child's device.
+2.2 Users Ages 13 to 17
+If you are at least 13 but under 18 (or under the age of majority where you live), you may use the App only with the consent of your parent or legal guardian. Your parent or legal guardian must review and agree to these Terms on your behalf and is responsible for supervising your use.
+2.3 Proof of Parent or Legal Guardian Consent
+Shift Change may request proof of parent or legal guardian consent at any time. We may also rely on age and parental consent information provided by an App Store Provider where state law requires it. If we request proof and do not receive it, or if the App Store Provider indicates that consent has not been given or has been withdrawn, we may limit or end the minor's access to the App or to certain features, such as Sponsor Offers.
+2.4 Capacity to Contract
+By using the App, you confirm that you can form a binding contract (or that your parent or legal guardian has agreed to these Terms for you) and that you are not barred from using the App under the laws of the United States or any other applicable country, including U.S. sanctions laws.
+3. THE APP AND HOW IT WORKS
+3.1 What the App Does
+Shift Change helps people with rotating or irregular work schedules plan shifts, track paydays, add calendar notes, and set alarms, reminders, timers, and stopwatches.
+3.2 No Accounts; Your Data Stays on Your Device
+The App does not require or offer user accounts. User Data is stored on your device. We do not operate servers for User Data and do not receive it. Section 6 of these Terms and Section 2 (Information Stored on Your Device) of our Privacy Policy explain this in more detail.
+3.3 Free App
+The App is free to download and use. We do not charge you fees, offer subscriptions, or process payments. We may earn revenue from Sponsor Offers, as described in Section 7.
+3.4 Interactive Website Demo
+The Demo shows how the App works using sample data that stays in your web browser. The Demo does not create an account, schedule alarms, or send your entries to us. These Terms apply to your use of the Website and Demo.
+3.5 Device Permissions
+Some features require permissions on your device, such as notifications, exact alarms, full-screen alerts, or Apple's AlarmKit authorization. You choose which permissions to grant and may change them in your device settings at any time. If you deny or remove a permission, related features, including alarms, may not work.
+4. ALARMS AND NOTIFICATIONS BY DEVICE AND OPERATING SYSTEM
+How the App schedules alarms and reminders depends on your device and operating system. This Section 4 explains the main differences. Section 5 applies to all of them.
+4.1 Android
+On Android, shift alarms are set as system alarm clocks, the same way dedicated alarm apps set them. When an alarm goes off, the App opens a full-screen alarm screen and plays sound at your alarm volume. These alarms do not depend on notification or Do Not Disturb permissions the way ordinary notifications do. Android limits how many alarms an app can schedule (about 500). To stay under that limit, the App registers no more than 400 alarms at a time from your year-long plan, soonest first. Night-before reminders are ordinary notifications, so they do not use alarm slots.
+4.2 iOS 26 and Later
+On iOS 26 and later, with your permission, the App uses Apple's AlarmKit to schedule shift alarms as native system alarms rather than notifications. The App registers your soonest 400 alarms and saves the rest of your year's plan on your device. It adds alarms from that saved plan, without cancelling alarms already set, when you open the App, tap a notification, or iOS allows a background refresh. iOS controls when background refreshes happen. Open the App regularly to keep your alarm queue full.
+4.3 Notifications on Any iOS Version
+iOS allows each app only 64 pending notifications. The App always keeps some of those slots free for the running timer, snoozes, the weekly reminder, and a queue notice, and uses the remaining slots for your soonest reminders and heads-up notices. If some items do not fit yet, the App keeps them queued and sends a notice asking you to open the App a day before the first queued item is due. When you change something, the App updates only the notifications that changed. Items that are queued will not alert you until you open the App and they are scheduled.
+4.4 Supported iOS Versions Before iOS 26
+On supported iOS versions before iOS 26, you can still manage shifts and paydays, use calendar notes and reminders, and use the in-app timer and stopwatch. However:
+Timer alerts and reminders use local notifications. They require your permission, are subject to iOS's limit of 64 pending notifications per app, and can be silenced by your device settings, such as Silent mode, Focus, or Do Not Disturb.
+Shift alarms, native Stop and Snooze controls, Live Activities, and the Shift Change Home Screen calendar widget are not available.
+These limits exist because Apple introduced AlarmKit in iOS 26, and because the App's Live Activities and calendar widget are built for iOS 26 and later. IF YOU USE THE APP ON A VERSION OF iOS EARLIER THAN iOS 26, THE APP WILL NOT SET SHIFT ALARMS FOR YOU, AND REMINDERS MAY NOT SOUND OR APPEAR. WE ARE NOT RESPONSIBLE FOR ANY MISSED SHIFT, LATE ARRIVAL, MISSED REMINDER, OR OTHER LOSS THAT RESULTS FROM THESE LIMITS. YOU AGREE TO USE A SEPARATE ALARM CLOCK OR ALARM APP FOR ANY SHIFT OR OBLIGATION YOU CANNOT AFFORD TO MISS.
+4.5 Operating System and Device Changes
+Apple and Google control their operating systems, alarm and notification systems, permission rules, and background refresh schedules, and they may change them at any time. Device makers may also add battery-saving or background limits. These changes may affect how the App works, and we may need time to update the App, or may be unable to support a feature on some devices or versions.
+5. ALARMS AND SCHEDULES ARE NOT GUARANTEED
+5.1 Not a Life-Safety Tool
+The App is a scheduling and alarm convenience tool. It is not an emergency service, medical device, or life-safety system.
+5.2 Factors Outside Our Control
+Alarms, notifications, timers, widgets, Live Activities, and shift or payday calculations depend on things we do not control, including your device, operating system version, power and battery settings, background restrictions, permissions, volume and Silent mode, Focus and Do Not Disturb settings, device restarts, storage space, time and time-zone changes (including daylight saving time), and the information you enter. They may be delayed, muted, interrupted, inaccurate, or unavailable.
+5.3 Use a Backup Alarm
+DO NOT RELY ON THE APP AS YOUR ONLY MEANS OF WAKING UP, REPORTING TO WORK, TAKING MEDICATION, OR MEETING ANY OTHER CRITICAL OBLIGATION. ALWAYS USE AN INDEPENDENT BACKUP ALARM.
+5.4 Schedules and Paydays Are Your Entries
+Shift and payday information in the App is based only on what you enter. It is a reminder tool, not a payroll calculation or a guarantee of payment. The App does not determine your work schedule, hours, pay, or employment rights. Always confirm your schedule and paydays with your employer.
+5.5 Check Your Alarms
+You are responsible for checking that your alarms and reminders are set correctly, especially after you change your schedule, update the App or your operating system, restart your device, or travel across time zones.
+6. YOUR INFORMATION AND YOUR DEVICE
+6.1 Your Responsibility for Entries
+You are responsible for the accuracy of the User Data you enter. Do not enter information you are not authorized to store on your device, such as your employer's confidential information or another person's private information.
+6.2 Device Security and Backups
+User Data is stored on your device and protected by your device's own security. The App does not add its own encryption layer. You are responsible for securing your device (for example, with a passcode) and for managing any device or cloud backups. If your device is lost, damaged, reset, or replaced, or if you delete the App, your User Data may be lost unless you have a backup. We cannot recover it for you.
+6.3 Information Visible on Your Device
+Alarm, shift, and reminder information may appear in notifications, on your lock screen, in widgets, or in Live Activities, where other people near your device may see it. You can control this through your device settings.
+6.4 Privacy Policy
+Our Privacy Policy explains how information is handled, including Section 2 (Information Stored on Your Device) and Section 7 (Sponsor Offers and How Information Is Shared) of our Privacy Policy.
+7. SPONSOR OFFERS AND THIRD-PARTY SERVICES
+7.1 Sponsor Offers
+The App currently has no Sponsor Offers. In the future, the Exclusives tab may show Sponsor Offers, and we may receive payment or other compensation from sponsors for showing them. Sponsor Offers will be identified as sponsored. If we add Sponsor Offers, the App will choose which offers to show on your device, using the occupation you select, and will not send your occupation, schedule, profile, or any device or advertising identifier to a sponsor. Selecting an offer opens the sponsor's website or app.
+7.2 No Endorsement
+Showing a Sponsor Offer does not mean we endorse, recommend, or guarantee the sponsor or its products, services, or offers. Any purchase or other transaction is solely between you and the sponsor.
+7.3 Third-Party Terms Govern
+Once you leave the App or Website through an external link, the sponsor or other third party may collect information directly from you or your browser under its own privacy notice and terms, which we do not control. We are not responsible for third-party websites, apps, products, services, or content.
+8. END USER LICENSE AGREEMENT (EULA)
+8.1 License Grant
+The App is licensed, not sold, to you. Subject to these Terms, the Company grants you a limited, personal, non-exclusive, non-transferable, non-sublicensable, revocable license to download, install, and use the App on devices you own or control, for your personal, non-commercial use, and as permitted by the applicable App Store's usage rules (including Apple's Family Sharing, where available).
+8.2 Restrictions
+Except where applicable law does not allow these restrictions, you may not: (a) copy, modify, translate, or create derivative works of the App; (b) distribute, sell, rent, lease, lend, sublicense, or otherwise make the App available to others, except as App Store rules allow; (c) remove or change any copyright, trademark, or other proprietary notice; (d) interfere with or bypass the App's operation or security; or (e) use the App unlawfully or to violate another person's rights.
+8.3 Reverse Engineering Prohibition
+You may not reverse engineer, decompile, disassemble, or attempt to derive the App's source code, except to the extent that applicable law (or an open-source license that applies to a component) expressly permits it despite this restriction.
+8.4 Updates and Upgrades
+We may provide updates, change or remove features, or suspend or discontinue the App, subject to applicable law and App Store rules. Updates may install automatically depending on your device and App Store settings. Some updates may be required to keep using the App. These Terms apply to all updates unless an update comes with separate terms.
+8.5 Support
+We are not required to provide maintenance or support, but you may contact us at shiftchangesupport@lsadvancements.com. App Store Providers have no obligation to provide maintenance or support for the App.
+8.6 Open-Source Components
+The App includes third-party and open-source components that are licensed under their own terms, which are available in the App's settings. Those terms control for those components.
+8.7 Export Compliance
+You may not use, export, or re-export the App except as authorized by U.S. law and the laws of the place where you obtained it. You may not export the App to any U.S.-embargoed country or to anyone on a U.S. government list of prohibited or restricted parties.
+8.8 U.S. Government End Users
+The App is "commercial computer software" and "commercial computer software documentation." U.S. government end users acquire the App only with the rights given to all other users under these Terms.
+8.9 Termination of License
+Your license ends automatically if you materially violate these Terms. When your license ends, you must stop using the App and delete it from your devices.
+9. INTELLECTUAL PROPERTY
+9.1 Ownership
+The Company and its licensors own all rights in the App, Website, and Demo, including their software, design, text, graphics, icons, and sounds. These Terms do not transfer ownership of anything to you, and grant you no rights except the limited license in Section 8.1.
+9.2 Trademarks
+Shift Change™ and the Shift Change logo are trademarks used by L.S. Advancements LLC under license. You may not use them without our prior written permission, except to refer to the App accurately.
+9.3 Feedback
+If you send us ideas or suggestions about the App, we may use them without any obligation to you.
+10. ACCEPTABLE USE
+10.1 Prohibited Activities
+You agree not to: (a) use the App, Website, or Demo for any unlawful purpose; (b) try to gain unauthorized access to, disrupt, or overload the App, Website, or related systems; (c) use bots, scrapers, or other automated tools on the Website; (d) introduce viruses or other harmful code; or (e) use the App in a way that could endanger you or others, such as interacting with the App while driving.
+10.2 Enforcement
+If you violate this Section 10, we may take any action permitted by law, including ending your license under Section 8.9.
+11. APP STORE TERMS
+11.1 Apple App Store
+If you downloaded the App from Apple's App Store, these additional terms apply:
+Acknowledgment. These Terms are between you and the Company only, not Apple. The Company, not Apple, is solely responsible for the App and its content.
+Scope of License. Your license is limited to using the App on Apple-branded products that you own or control, as permitted by the Usage Rules in Apple's Media Services Terms and Conditions, except that the App may be accessed by other accounts associated with you through Family Sharing or volume purchasing.
+Maintenance and Support. The Company is solely responsible for any maintenance and support, as described in Section 8.5. Apple has no obligation to provide any maintenance or support for the App.
+Warranty. The Company is solely responsible for any product warranty not effectively disclaimed. If the App fails to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price, if any, for the App. To the maximum extent permitted by law, Apple has no other warranty obligation for the App.
+Product Claims. The Company, not Apple, is responsible for addressing any claims by you or a third party relating to the App or your possession or use of it, including (a) product liability claims, (b) claims that the App fails to meet any legal or regulatory requirement, and (c) claims under consumer protection, privacy, or similar laws.
+Intellectual Property Claims. If a third party claims that the App or your possession and use of it infringes that party's intellectual property rights, the Company, not Apple, is solely responsible for the investigation, defense, settlement, and discharge of that claim.
+Legal Compliance. You confirm that you are not located in a country subject to a U.S. government embargo or designated by the U.S. government as a "terrorist supporting" country, and that you are not on any U.S. government list of prohibited or restricted parties.
+Developer Name and Address. Questions, complaints, or claims about the App should be sent to the Company at the contact information in Section 16.8.
+Third-Party Terms. You must comply with any applicable third-party terms when using the App.
+Third-Party Beneficiary. Apple and its subsidiaries are third-party beneficiaries of these Terms. Once you accept these Terms, Apple has the right (and will be deemed to have accepted the right) to enforce these Terms against you as a third-party beneficiary.
+11.2 Google Play
+If you downloaded the App from Google Play, you also agree to the Google Play Terms of Service. Google is not responsible for the App, and Google has no obligation to provide maintenance or support for it.
+11.3 Conflicts
+If these Terms conflict with an App Store Provider's mandatory terms, the App Store Provider's terms control only to the extent of the conflict.
+12. DISCLAIMERS
+12.1 As-Is Disclaimer
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE APP, WEBSITE, AND DEMO ARE PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED OR ERROR-FREE, THAT ANY ALARM, REMINDER, OR NOTIFICATION WILL SOUND OR APPEAR ON TIME OR AT ALL, OR THAT ANY SCHEDULE OR PAYDAY WILL BE CORRECT.
+12.2 No Professional Advice
+The App does not provide legal, employment, payroll, financial, medical, or other professional advice.
+12.3 Consumer Rights Preserved
+Some states do not allow certain warranty exclusions. Any warranty or consumer right that cannot legally be excluded remains in effect, but only to the minimum extent required by law.
+13. LIMITATION OF LIABILITY AND INDEMNITY
+13.1 Exclusion of Consequential Damages
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COMPANY AND ITS MEMBERS, MANAGERS, OFFICERS, EMPLOYEES, AGENTS, LICENSORS, AND SUPPLIERS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR FOR LOST WAGES, LOST EMPLOYMENT, DISCIPLINE BY AN EMPLOYER, LOST PROFITS, LOST DATA, OR LOST GOODWILL, ARISING FROM OR RELATED TO THE APP, WEBSITE, DEMO, OR THESE TERMS, INCLUDING MISSED, LATE, SILENCED, OR INCORRECT ALARMS, REMINDERS, NOTIFICATIONS, SCHEDULES, OR PAYDAYS, EVEN IF WE WERE ADVISED THAT SUCH DAMAGES WERE POSSIBLE.
+13.2 Cap on Liability
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, OUR TOTAL LIABILITY FOR ALL CLAIMS RELATED TO THE APP, WEBSITE, DEMO, OR THESE TERMS WILL NOT EXCEED THE GREATER OF (A) THE AMOUNT YOU PAID US FOR THE APP IN THE 12 MONTHS BEFORE THE CLAIM AROSE OR (B) US $50.
+13.3 Exceptions
+Some states do not allow these limits. Nothing in these Terms limits liability for fraud, gross negligence, willful misconduct, or death or personal injury caused by our negligence, or any other liability that applicable law does not allow to be limited.
+13.4 Force Majeure
+We are not responsible for any delay or failure caused by events beyond our reasonable control, including operating system or App Store changes, power or network outages, natural disasters, or government action.
+13.5 User Indemnification
+To the extent permitted by law, you agree to indemnify and hold harmless the Company and its members, managers, employees, agents, and licensors from third-party claims and reasonable expenses, including reasonable attorneys' fees, arising from your unlawful use of the App or your material violation of these Terms.
+14. DISPUTE RESOLUTION
+14.1 Governing Law
+Florida law and applicable U.S. federal law govern these Terms, without regard to conflict-of-law principles. The Federal Arbitration Act governs Sections 14.3 through 14.7.
+14.2 Informal Resolution First
+Before starting arbitration or a court case, you and the Company each agree to send the other a written notice describing the dispute and the relief requested, and to try in good faith to resolve it for 30 days. Send notices to shiftchangesupport@lsadvancements.com or to our mailing address in Section 16.8. Any deadline for filing a claim is paused during this 30-day period.
+14.3 Mandatory Arbitration
+Except as stated in Section 14.4, you and the Company agree to resolve any dispute arising from or relating to the App, Website, Demo, or these Terms through final, binding, individual arbitration instead of in court. The American Arbitration Association ("AAA") will administer the arbitration under its Consumer Arbitration Rules before one neutral arbitrator. The arbitrator decides all issues, including the scope and enforceability of this arbitration agreement, except as stated in Section 14.5. Any hearing will take place in the county where you live or by video conference, unless we both agree otherwise. Filing and arbitrator fees will be paid as the AAA Consumer Arbitration Rules require. The arbitrator may award the same individual relief a court could award.
+14.4 Small Claims and Intellectual Property Exceptions
+Either party may bring an individual claim in small claims court if it qualifies. Either party may also ask a court for an order to stop infringement or misuse of intellectual property rights.
+14.5 Class Action and Jury Trial Waiver
+YOU AND THE COMPANY MAY BRING CLAIMS ONLY IN AN INDIVIDUAL CAPACITY, AND NOT AS A PLAINTIFF OR CLASS MEMBER IN ANY CLASS, COLLECTIVE, OR REPRESENTATIVE ACTION. YOU AND THE COMPANY EACH WAIVE THE RIGHT TO A JURY TRIAL. If a court finds this waiver unenforceable for a particular claim, that claim (and only that claim) will be decided by a court under Section 14.8, after the arbitration of any other claims is complete.
+14.6 Mass Arbitration
+If 25 or more similar arbitration demands are filed against the Company by or with the help of the same law firm or group, the AAA's Mass Arbitration Supplementary Rules will apply, and the demands may be handled in batches as those rules allow.
+14.7 30-Day Opt-Out
+You may opt out of Sections 14.3 through 14.6 by sending an email to shiftchangesupport@lsadvancements.com, or a letter to our mailing address in Section 16.8, within 30 days after you first accept these Terms. Use the subject "Arbitration Opt-Out" and include your name and a clear statement that you are opting out. Opting out does not affect any other part of these Terms.
+14.8 Venue and Jurisdiction
+Any dispute that is not arbitrated will be decided exclusively in the state courts located in Pasco County, Florida, or in the U.S. District Court for the Middle District of Florida, Tampa Division, unless applicable consumer protection law allows you to bring the claim elsewhere. You and the Company consent to the personal jurisdiction of those courts.
+14.9 Time Limit for Claims
+To the extent permitted by law, any claim must be filed within one year after it arises, or it is permanently barred.
+15. TERM AND TERMINATION
+15.1 Duration
+These Terms apply from the time you first accept them until they are terminated.
+15.2 Termination by You
+You may end these Terms at any time by deleting the App from all of your devices and stopping use of the Website and Demo.
+15.3 Termination by Us
+We may end your license under Section 8.9, or end these Terms for everyone if we discontinue the App.
+15.4 Effect of Termination
+When these Terms end, your license ends, and you must stop using the App and delete it. User Data stays on your device until you delete it.
+15.5 Survival
+Sections 5 (Alarms and Schedules Are Not Guaranteed), 9 (Intellectual Property), 11 (App Store Terms), 12 (Disclaimers), 13 (Limitation of Liability and Indemnity), 14 (Dispute Resolution), 15.5 (Survival), and 16 (General Terms) survive termination.
+16. GENERAL TERMS
+16.1 Entire Agreement
+These Terms and our Privacy Policy are the entire agreement between you and the Company about the App, Website, and Demo, and replace any prior agreements about them.
+16.2 Severability
+If any part of these Terms is found unenforceable, the rest remains in effect, and the unenforceable part will be enforced to the maximum extent permitted by law.
+16.3 Waiver
+Our failure to enforce any part of these Terms is not a waiver of our right to enforce it later.
+16.4 Assignment
+You may not assign these Terms without our written consent. We may assign them as part of a merger, acquisition, sale of assets, or transfer of the App business.
+16.5 Notices
+We may send you notices through the App or on the Website. You may send notices to us using the contact information in Section 16.8. Legal notices to us must be in writing.
+16.6 Relationship of the Parties
+Nothing in these Terms creates a partnership, joint venture, employment, or agency relationship between you and the Company.
+16.7 Headings and Interpretation
+Headings are for convenience only. "Including" means "including without limitation."
+16.8 Contact Information
+Company
+
+L.S. Advancements LLC, a Florida limited liability company
+
+
+
+Mailing Address
+
+34225 Carronade Ct., Wesley Chapel, FL 33543
+
+
+
+Support and Legal Notices
+
+shiftchangesupport@lsadvancements.com
+
+
+
+Privacy Questions
+
+shiftchangeprivacy@lsadvancements.com
+
+
+
+Website
+
+lsadvancements.com
