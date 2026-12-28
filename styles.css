@@ -399,6 +399,8 @@ h1 {
 }
 
 .card li strong { color: var(--text); }
+
+.bullet-aligned p { padding-left: 1.1rem; }
 .contact-panel h2 { margin-top: 0.85rem; }
 
 .limitations {
