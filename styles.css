@@ -403,6 +403,7 @@ h1 {
 .card ul.tester-list {
   grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
   column-gap: 2rem;
+  list-style-position: inside;
 }
 .bullet-aligned p,
 .card p.tester-summary {
