@@ -143,8 +143,50 @@
         </div>
       </section>
 
+      <section class="details reliability" aria-labelledby="reliability-heading">
+        <h2 id="reliability-heading">What makes it so reliable?</h2>
+        <div class="cards platform-cards">
+          <article class="panel card">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 17a8 8 0 0 1 16 0zM7.5 7 5.8 4.5M16.5 7l1.7-2.5"/><circle cx="9" cy="13" r=".8" fill="currentColor"/><circle cx="15" cy="13" r=".8" fill="currentColor"/>
+              </svg>
+            </span>
+            <h3>On Android</h3>
+            <ul>
+              <li><strong>Smarter than the Clock app.</strong> The built-in Clock app can only repeat alarms on set weekdays, so rotating shifts mean turning alarms on and off by hand. Shift Change&trade; follows your rotation, so alarms are set for your workdays and stay off on your days off, with nothing to remember or forget.</li>
+              <li><strong>Alarms already set, months ahead.</strong> The phone's Clock app sets only your next alarm and relies on it ringing properly to set the one after. Shift Change&trade; gives Android each upcoming alarm ahead of time, so should one alarm go wrong, it won't break the chain for the next.</li>
+              <li><strong>Up to a year of alarms, topped up automatically.</strong> Up to 400 alarms are set at once, covering as much as 366 days ahead. The queue is topped up in the background every 14 days and each time you open the app. If you have more alarms than fit, an extra top-up runs once half of the set alarms have gone off.</li>
+              <li><strong>Real alarm clock alarms.</strong> Shift Change&trade; schedules exact alarm-clock alarms, so they're designed to ring on time even when battery saver is on or your phone has been sitting idle.</li>
+              <li><strong>Full-screen alarms.</strong> Alarms open over the Lock Screen with a slide-to-turn-off control so they're hard to dismiss by accident.</li>
+              <li><strong>Survives restarts.</strong> Saved alarms come back after your phone reboots, even before you unlock it.</li>
+              <li><strong>Keeps itself up to date.</strong> After an app update or a time zone or clock change, the schedule rebuilds in the background without opening the app.</li>
+              <li><strong>Permission checks.</strong> Settings shows whether notifications and exact alarms are allowed, so you can fix problems before a shift.</li>
+            </ul>
+          </article>
+          <article class="panel card">
+            <span class="icon-tile" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 5.5h3"/>
+              </svg>
+            </span>
+            <h3>On iPhone</h3>
+            <ul>
+              <li><strong>Smarter than the Clock app.</strong> The iPhone Clock app only repeats alarms on chosen days of the week, which doesn't fit a rotating schedule. Shift Change&trade; builds alarms from your rotation, so each one lands on the right date, including overnight and rotating shifts.</li>
+              <li><strong>Alarms already set, months ahead.</strong> Like the phone's Clock app, Shift Change&trade; hands its alarms to iOS so they ring without the app open. Instead of a weekly repeat, each upcoming shift gets its own dated alarm, so should one alarm go wrong, it won't affect the next.</li>
+              <li><strong>Up to a year of alarms, topped up automatically.</strong> Up to 400 alarms are set at once, covering as much as 366 days ahead. The queue is topped up every time you open the app and during background refreshes, which the app requests every few hours and iOS runs when it allows. If more alarms are waiting than fit, you'll get a reminder to open the app the day before they're needed.</li>
+              <li><strong>Apple's own alarm system.</strong> On iOS 26 and later, Shift Change&trade; uses AlarmKit, the system alarms that ring through Silent mode and Focus.</li>
+              <li><strong>Snooze on the Lock Screen.</strong> A snoozed alarm counts down on the Lock Screen and in the Dynamic Island, with a button to turn it off.</li>
+              <li><strong>Refreshes in the background.</strong> When iOS allows, the app tops up upcoming alarms and adjusts to time zone changes without being opened.</li>
+              <li><strong>Safe updates.</strong> Editing your schedule adds new alarms before removing old ones, so an interrupted update never leaves you with fewer alarms.</li>
+              <li><strong>No unreliable fallbacks.</strong> Shift alarms need iOS 26 or later. On earlier versions, Shift Change&trade; won't schedule them rather than rely on notifications that can be late or silenced. Your calendar, paydays, notes, and reminders still work.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
       <aside class="limitations" id="alarm-limitations">
-        <p><a class="footnote-star" href="#about-heading" aria-label="Return to the headline">*</a> A repeating rotation can have no end date, but alarms aren't queued forever. To work within phone limits, Shift Change&trade; schedules alarms in a rolling window—up to about 366 days ahead and 400 alarms at a time. Older iOS versions have a smaller notification limit. The app needs opportunities to refresh the queue, and operating-system or battery restrictions, revoked permissions, force-stopping the app, or removing it or its data can interrupt delivery. That's why alarms can't be guaranteed indefinitely.</p>
+        <p><a class="footnote-star" href="#about-heading" aria-label="Return to the headline">*</a> A repeating rotation can have no end date, but alarms aren't queued forever. To work within phone limits, Shift Change&trade; schedules alarms in a rolling window—up to about 366 days ahead and 400 alarms at a time. On iPhone, shift alarms require iOS 26 or later. The app needs opportunities to refresh the queue, and operating-system or battery restrictions, revoked permissions, force-stopping the app, or removing it or its data can interrupt delivery. That's why alarms can't be guaranteed indefinitely.</p>
       </aside>
     </main>
 

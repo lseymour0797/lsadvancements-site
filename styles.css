@@ -387,6 +387,18 @@ h1 {
 }
 
 .card p + p { margin-top: 0.65rem; }
+
+.platform-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.card ul {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding-left: 1.1rem;
+  color: var(--muted);
+}
+
+.card li strong { color: var(--text); }
 .contact-panel h2 { margin-top: 0.85rem; }
 
 .limitations {
