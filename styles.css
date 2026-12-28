@@ -404,10 +404,12 @@ h1 {
   grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
   column-gap: 2rem;
 }
-.bullet-aligned p {
+.bullet-aligned p,
+.card p.tester-summary {
   max-width: none;
   padding-left: 1.1rem;
 }
+.card p.tester-summary { margin-bottom: 1rem; }
 .contact-panel h2 { margin-top: 0.85rem; }
 
 .limitations {
