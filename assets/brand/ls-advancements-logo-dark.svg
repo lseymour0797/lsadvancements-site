@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 35 950 790" role="img" aria-label="L.S. Advancements">
+  <path d="M55 55H180V500H540L430 610H55Z" fill="#F1F1EF"/>
+  <path d="M700 55L810 165H471.25A56.25 56.25 0 0 0 471.25 277.5H738.75A166.25 166.25 0 0 1 738.75 610H470L580 500H738.75A56.25 56.25 0 0 0 738.75 387.5H471.25A166.25 166.25 0 0 1 471.25 55Z" fill="#F1F1EF"/>
+  <path d="M745 55H776L881 160L776 265H745L850 160Z" fill="#E5323B"/>
+  <path d="M787 55H818L923 160L818 265H787L892 160Z" fill="#E5323B"/>
+  <path d="M829 55H860L965 160L860 265H829L934 160Z" fill="#E5323B"/>
+  <text x="55" y="775" textLength="912.6" lengthAdjust="spacing" fill="#F1F1EF" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="84">ADVANCEMENTS</text>
+</svg>

@@ -117,6 +117,13 @@ a { color: inherit; }
   padding-block: clamp(2.75rem, 7vw, 5.5rem) 3.5rem;
 }
 
+.company-logo {
+  display: block;
+  width: min(65%, 16rem);
+  height: auto;
+  margin: 0 auto clamp(2.75rem, 7vw, 5rem);
+}
+
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 0.94fr);
